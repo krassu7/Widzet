@@ -1,0 +1,34 @@
+{
+ "skill": "b2231ac8.b6c50355",
+ "harness": "1.1",
+ "name": "Market Watchlist",
+ "prompt": "Premium dark stock market watchlist widget, independent of any brokerage. Current prices, daily change in currency and percent, green for gains and red for losses, mini price charts per stock, add and remove stocks and ETFs, market overview of S&P 500, NASDAQ, Anthropic and NVDA, top gainers and losers, automatic refresh, last updated time, real-time clearly told apart from delayed quotes, never fabricated prices. Bloomberg-inspired black and graphite look.",
+ "look": {
+  "level": 3,
+  "style": "Badge board",
+  "idea": "How my stocks and the market move today",
+  "hero": "watchlist rows led by a colored monogram badge, with price, change and sparkline",
+  "archetype": "color-coded list",
+  "palette": "light and deep purple, green, red, amber, colored badges",
+  "type": "rounded"
+ },
+ "hosts": [
+  "query1.finance.yahoo.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "asked",
+   "words": "automatic refresh",
+   "minutes": 15
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 5
+  }
+ ]
+}
